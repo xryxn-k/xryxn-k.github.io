@@ -1,36 +1,52 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Aryan Kumar — Portfolio
 
-## Getting Started
+Premium, futuristic, recruiter-friendly portfolio built with **Next.js (App Router)**, **TypeScript**, **Tailwind**, **Framer Motion**, **GSAP**, **Lenis**, and modern UI patterns.
 
-First, run the development server:
+## Features
+
+- **Dark by default** with `next-themes`
+- **Smooth scrolling** (Lenis)
+- **Page transitions** (`src/app/template.tsx` + Framer Motion)
+- **Scroll progress indicator**
+- **Custom cursor** (desktop)
+- **Command palette** (`Ctrl+K`) for navigation
+- **Projects modals** (Radix Dialog)
+- **Sitemap + robots** for SEO
+
+## Local development
 
 ```bash
+cd portfolio
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Production build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm run start
+```
 
-## Learn More
+## Deploy to Vercel
 
-To learn more about Next.js, take a look at the following resources:
+1. Push the repo to GitHub.
+2. Import into Vercel.
+3. Set `NEXT_PUBLIC_SITE_URL` to your production domain (recommended), e.g. `https://your-domain.vercel.app`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Customize content
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Edit:
 
-## Deploy on Vercel
+- `src/content/portfolio.ts`
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Project structure
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `src/app/` – routes + providers + SEO (`sitemap.ts`, `robots.ts`)
+- `src/components/site/` – navbar/footer/cursor/command palette
+- `src/components/sections/` – page sections
+- `src/components/fx/` – visual effects (particles)
+- `src/lib/` – utilities (`cn`)
+
